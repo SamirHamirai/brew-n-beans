@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css?family=Lobster&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.d1 {
+    background-color: #4B3621;
+    margin-top: 48px;
+    margin-bottom: 48px;
+    border-radius: 50px;
+}
+
+.n1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    margin-left: 10px;
+    align-items: center;
+}
+
+.img1 {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.c1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+.edit1 {
+    margin: auto;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.edit2 {
+    margin-top: 4rem;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.e2 {
+    margin-top: 4rem;
+    margin-right: 2rem;
+    margin-left: 2rem;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Login Page Styles */
+.l1 {
+    background-image: url(../img/Signup.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.l2 {
+    border-radius: 20px;
+    background-color: rgba(245, 245, 245, 0.4); /* semi-transparent */
+    backdrop-filter: blur(10px);
+    color: black;
+    width: 350px;
+    height: auto;
+    padding: 20px;
+    padding-bottom: 30px;
+}
+
+.welcome-text {
+    font-family: 'Lobster', cursive;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Signup Page Styles */
+.l3 {
+    background-image: url(../img/Signup.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+/* Front Page Styles */
+.welcome-text-work {
+    font-family: 'Lobster', cursive;
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.work{
+    font-family: 'Lobster', cursive;
+    font-size: 32px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clo {
+    background-color: #4B3621;
+    text-align: center;
+    color: white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 45px;
+}
+
+.btn-outline-dark:hover {
+  color: white !important;
+}
+
+.cd1{
+    width: 20rem;
+}

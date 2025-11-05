@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Brew n' Beans</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            background-color: #fdfaf6;
+            font-family: 'Georgia', serif;
+        }
+
+        .thank-you-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .thank-you-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            background-color: #ffffff;
+            overflow: hidden;
+        }
+
+        .card-header {
+            background-color: #6f4e37;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 0;
+        }
+
+        .success-icon {
+            font-size: 5rem;
+            color: #28a745;
+            animation: bounce 1s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-30px);
+            }
+            60% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .card-body {
+            padding: 3rem 2rem;
+        }
+
+        .card-title {
+            color: #4a3728;
+            font-weight: bold;
+        }
+
+        .card-text {
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn-custom {
+            background-color: #6f4e37;
+            border-color: #6f4e37;
+            color: #fff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom:hover {
+            background-color: #5a3f2b;
+            border-color: #5a3f2b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="thank-you-container">
+        <div class="col-lg-6 col-md-8 col-sm-10 mx-auto">
+            <div class="card thank-you-card">
+                
+                <div class="card-header">
+                    <h1>Brew n' Beans</h1>
+                </div>
+                <div class="card-body text-center">
+                    <i class="fas fa-check-circle success-icon mb-4"></i>
+                    <h2 class="card-title">Thank You For Your Order!</h2>
+                    <p class="card-text">Your order has been placed successfully and is now being prepared with care. We'll notify you once it's on its way!</p>
+                    <a href="front.php" class="btn btn-custom">Continue Shopping</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
